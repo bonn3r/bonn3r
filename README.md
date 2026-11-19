@@ -7,8 +7,9 @@ Olá, me chamo Willian Bonner, ou melhor, Jimi. Sou mestrando em física pela Un
 Atualmente, esses são meus principais repositórios abertos. 
 
 <a href="https://github.com/bonn3r/qscience">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=bonn3r&repo=qscience&show_owner&theme=light">
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=bonn3r&repo=qscience&show_owner">
 </a>
+
 <a href="https://github.com/bonn3r/programas_bsc_thesis">
     <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=bonn3r&repo=programas_bsc_thesis&show_owner&theme=light" />
 </a>
