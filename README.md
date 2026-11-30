@@ -1,6 +1,6 @@
 # Jimi
 
-Olá, me chamo Willian Bonner, ou melhor, Jimi. Sou mestrando em física pela Universidade Federal de Pernambuco. Meu foco na física se mantém voltado para a parte teórica e, dessa forma, sou conduzido a utilizar métodos computacionais (computação algébrica ou métodos numéricos) para analisar alguns resultados. Assim, crio programas e naturalmente venho aqui para guardá-los. Eventualmente, atualizarei alguns códigos se necessário. Além disso, mantenho meu site pessoal hospedado aqui e gosto de programar como passatempo.
+Olá, me chamo Willian Bonner, ou melhor, Jimi. Sou mestrando em física pela Universidade Federal de Pernambuco. Meu foco na física se mantém voltado para a parte teórica e, dessa forma, sou conduzido a utilizar métodos computacionais (computação algébrica ou métodos numéricos) para analisar alguns resultados. Assim, crio programas e naturalmente venho aqui para guardá-los.
 
 ## Principais Repositórios
 
